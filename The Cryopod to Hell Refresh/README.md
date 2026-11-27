@@ -856,7 +856,7 @@
 
 </details>
 
-<details><summary>Parts 751 - 786</summary>
+<details><summary>Parts 751 - 787</summary>
 
 | Part Name | Word Count | Character Count |
 | --- | --- | --- |
@@ -896,9 +896,10 @@
 | Part 784 Big Brain Time | 3,844 | 21,420 |
 | Part 785 MindCore Switch-up | 4,540 | 25,277 |
 | Part 786 OmniRecord Overload | 4,703 | 25,618 |
+| Part 787 Jeromes Justice | 4,467 | 24,110 |
 
 </details>
 
 
-**Total Words:** 3,222,509
-**Total Characters:** 18,132,251
+**Total Words:** 3,226,976
+**Total Characters:** 18,156,361

@@ -1,6 +1,6 @@
 {
-    "total_words": 3222509,
-    "total_chars": 18132251,
+    "total_words": 3226976,
+    "total_chars": 18156361,
     "parts": [
         {
             "name": "Part 001 Entering the Labyrinth",
@@ -3931,6 +3931,11 @@
             "name": "Part 786 OmniRecord Overload",
             "words": 4703,
             "chars": 25618
+        },
+        {
+            "name": "Part 787 Jeromes Justice",
+            "words": 4467,
+            "chars": 24110
         }
     ]
 }
