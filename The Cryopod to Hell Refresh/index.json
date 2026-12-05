@@ -1,6 +1,6 @@
 {
-    "total_words": 3226976,
-    "total_chars": 18156361,
+    "total_words": 3231350,
+    "total_chars": 18179915,
     "parts": [
         {
             "name": "Part 001 Entering the Labyrinth",
@@ -3935,7 +3935,12 @@
         {
             "name": "Part 787 Jeromes Justice",
             "words": 4467,
-            "chars": 24110
+            "chars": 24111
+        },
+        {
+            "name": "Part 788 Healing Humanity",
+            "words": 4374,
+            "chars": 23553
         }
     ]
 }
