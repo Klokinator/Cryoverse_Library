@@ -856,7 +856,7 @@
 
 </details>
 
-<details><summary>Parts 751 - 788</summary>
+<details><summary>Parts 751 - 789</summary>
 
 | Part Name | Word Count | Character Count |
 | --- | --- | --- |
@@ -891,16 +891,17 @@
 | Part 779 Adrenaline | 3,906 | 22,003 |
 | Part 780 Transition | 4,189 | 22,715 |
 | Part 781 Neon Genesis | 4,167 | 22,770 |
-| Part 782 Jasons Echo | 4,517 | 24,391 |
+| Part 782 Jasons Echo | 4,513 | 24,371 |
 | Part 783 Contingencies | 3,880 | 21,026 |
 | Part 784 Big Brain Time | 3,844 | 21,420 |
 | Part 785 MindCore Switch-up | 4,540 | 25,277 |
 | Part 786 OmniRecord Overload | 4,703 | 25,618 |
-| Part 787 Jeromes Justice | 4,467 | 24,111 |
-| Part 788 Healing Humanity | 4,374 | 23,553 |
+| Part 787 Jeromes Justice | 4,469 | 24,122 |
+| Part 788 Healing Humanity | 4,367 | 23,516 |
+| Part 789 Flaming Flight | 3,886 | 21,327 |
 
 </details>
 
 
-**Total Words:** 3,231,350
-**Total Characters:** 18,179,915
+**Total Words:** 3,235,227
+**Total Characters:** 18,201,196

@@ -1,6 +1,6 @@
 {
-    "total_words": 3231350,
-    "total_chars": 18179915,
+    "total_words": 3235227,
+    "total_chars": 18201196,
     "parts": [
         {
             "name": "Part 001 Entering the Labyrinth",
@@ -3909,8 +3909,8 @@
         },
         {
             "name": "Part 782 Jasons Echo",
-            "words": 4517,
-            "chars": 24391
+            "words": 4513,
+            "chars": 24371
         },
         {
             "name": "Part 783 Contingencies",
@@ -3934,13 +3934,18 @@
         },
         {
             "name": "Part 787 Jeromes Justice",
-            "words": 4467,
-            "chars": 24111
+            "words": 4469,
+            "chars": 24122
         },
         {
             "name": "Part 788 Healing Humanity",
-            "words": 4374,
-            "chars": 23553
+            "words": 4367,
+            "chars": 23516
+        },
+        {
+            "name": "Part 789 Flaming Flight",
+            "words": 3886,
+            "chars": 21327
         }
     ]
 }
