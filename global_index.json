@@ -2559,8 +2559,8 @@
         ]
     },
     "The Cryopod to Hell Refresh": {
-        "total_words": 3235227,
-        "total_chars": 18201196,
+        "total_words": 3239943,
+        "total_chars": 18227314,
         "parts": [
             {
                 "name": "Part 001 Entering the Labyrinth",
@@ -6505,7 +6505,12 @@
             {
                 "name": "Part 789 Flaming Flight",
                 "words": 3886,
-                "chars": 21327
+                "chars": 21329
+            },
+            {
+                "name": "Part 790 Marcos MindCore",
+                "words": 4716,
+                "chars": 26116
             }
         ]
     },

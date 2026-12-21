@@ -856,7 +856,7 @@
 
 </details>
 
-<details><summary>Parts 751 - 789</summary>
+<details><summary>Parts 751 - 790</summary>
 
 | Part Name | Word Count | Character Count |
 | --- | --- | --- |
@@ -898,10 +898,11 @@
 | Part 786 OmniRecord Overload | 4,703 | 25,618 |
 | Part 787 Jeromes Justice | 4,469 | 24,122 |
 | Part 788 Healing Humanity | 4,367 | 23,516 |
-| Part 789 Flaming Flight | 3,886 | 21,327 |
+| Part 789 Flaming Flight | 3,886 | 21,329 |
+| Part 790 Marcos MindCore | 4,716 | 26,116 |
 
 </details>
 
 
-**Total Words:** 3,235,227
-**Total Characters:** 18,201,196
+**Total Words:** 3,239,943
+**Total Characters:** 18,227,314
