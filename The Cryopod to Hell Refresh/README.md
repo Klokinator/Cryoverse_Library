@@ -899,10 +899,10 @@
 | Part 787 Jeromes Justice | 4,469 | 24,122 |
 | Part 788 Healing Humanity | 4,367 | 23,516 |
 | Part 789 Flaming Flight | 3,886 | 21,329 |
-| Part 790 Marcos MindCore | 4,716 | 26,116 |
+| Part 790 Marcos MindCore | 4,717 | 26,119 |
 
 </details>
 
 
-**Total Words:** 3,239,943
-**Total Characters:** 18,227,314
+**Total Words:** 3,239,944
+**Total Characters:** 18,227,317
