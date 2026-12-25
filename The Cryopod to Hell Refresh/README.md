@@ -856,7 +856,7 @@
 
 </details>
 
-<details><summary>Parts 751 - 790</summary>
+<details><summary>Parts 751 - 791</summary>
 
 | Part Name | Word Count | Character Count |
 | --- | --- | --- |
@@ -900,9 +900,10 @@
 | Part 788 Healing Humanity | 4,367 | 23,516 |
 | Part 789 Flaming Flight | 3,886 | 21,329 |
 | Part 790 Marcos MindCore | 4,717 | 26,119 |
+| Part 791 Future War | 4,282 | 23,918 |
 
 </details>
 
 
-**Total Words:** 3,239,944
-**Total Characters:** 18,227,317
+**Total Words:** 3,244,226
+**Total Characters:** 18,251,235

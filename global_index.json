@@ -2559,8 +2559,8 @@
         ]
     },
     "The Cryopod to Hell Refresh": {
-        "total_words": 3239944,
-        "total_chars": 18227317,
+        "total_words": 3244226,
+        "total_chars": 18251235,
         "parts": [
             {
                 "name": "Part 001 Entering the Labyrinth",
@@ -6511,6 +6511,11 @@
                 "name": "Part 790 Marcos MindCore",
                 "words": 4717,
                 "chars": 26119
+            },
+            {
+                "name": "Part 791 Future War",
+                "words": 4282,
+                "chars": 23918
             }
         ]
     },
