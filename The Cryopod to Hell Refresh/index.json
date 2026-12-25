@@ -1,6 +1,6 @@
 {
-    "total_words": 3244226,
-    "total_chars": 18251235,
+    "total_words": 3244224,
+    "total_chars": 18251221,
     "parts": [
         {
             "name": "Part 001 Entering the Labyrinth",
@@ -3954,8 +3954,8 @@
         },
         {
             "name": "Part 791 Future War",
-            "words": 4282,
-            "chars": 23918
+            "words": 4280,
+            "chars": 23904
         }
     ]
 }

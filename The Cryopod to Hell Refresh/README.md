@@ -900,10 +900,10 @@
 | Part 788 Healing Humanity | 4,367 | 23,516 |
 | Part 789 Flaming Flight | 3,886 | 21,329 |
 | Part 790 Marcos MindCore | 4,717 | 26,119 |
-| Part 791 Future War | 4,282 | 23,918 |
+| Part 791 Future War | 4,280 | 23,904 |
 
 </details>
 
 
-**Total Words:** 3,244,226
-**Total Characters:** 18,251,235
+**Total Words:** 3,244,224
+**Total Characters:** 18,251,221
